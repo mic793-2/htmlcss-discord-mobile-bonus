@@ -14,6 +14,11 @@ body {
   overflow-x: hidden;
 }
 
+/* aggiunta max-width al container */
+.container{
+  max-width: 512px;
+}
+
 header {
   margin-bottom: 50px;
 }
